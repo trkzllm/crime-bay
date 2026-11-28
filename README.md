@@ -1,5 +1,7 @@
 # Crime Bay
 
+A networked night-city heist game: break into a drill site or a vault, get the loot out, stay ahead of the cops, and make the evac. Built entirely from procedural primitives — no external assets.
+
 Сетевая игра про ночной город: пробраться к буру или сейфу, вынести добычу, не попасться копам и уйти на эвакуации. Всё строится процедурно из примитивов — ни одного внешнего ассета.
 
 ![City](screenshots/01-city.png)
